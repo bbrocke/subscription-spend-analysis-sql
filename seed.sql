@@ -1,0 +1,50 @@
+-- Subscription Spend Analysis — seed data
+-- Anonymized data: 32 subscriptions tracked as of Oct 2026; merchant names replaced with labels.
+-- Amounts unknown (credit-builder accounts) are NULL.
+
+INSERT INTO categories (category, description) VALUES
+('AI Tools', 'AI assistant and automation subscriptions'),
+('Finance', 'Cash advances, credit builders, banking fees'),
+('Health & Wellness', 'Wellness, therapy-adjacent, fitness'),
+('Entertainment', 'Music, video, audiobooks'),
+('Productivity', 'Task managers, notes, planning'),
+('Business', 'Creator business, domains, infra'),
+('Cloud & Storage', 'Storage, sync, device services'),
+('Education', 'Courses, learning, language'),
+('Creator Support', 'Creator payments'),
+('Shopping', 'Retail memberships'),
+('Other', 'Unidentified or uncategorized');
+
+INSERT INTO subscriptions (name, monthly_cost, frequency, status, easy_cut, last_charged, category) VALUES
+('Subscription 01', 14.99, 'monthly', 'failing', 1, '2026-09-15', 'Finance'),
+('Subscription 02', 30.00, 'monthly', 'active', 0, '2026-09-04', 'Education'),
+('Subscription 03', 29.99, 'monthly', 'active', 0, '2026-08-28', 'Health & Wellness'),
+('Subscription 04', 25.00, 'monthly', 'cancelled', 0, '2026-09-05', 'Business'),
+('Subscription 05', 21.32, 'monthly', 'active', 1, '2026-09-15', 'AI Tools'),
+('Subscription 06', 20.00, 'monthly', 'active', 1, '2026-08-22', 'Other'),
+('Subscription 07', 10.65, 'monthly', 'active', 0, NULL, 'Cloud & Storage'),
+('Subscription 08', 10.00, 'monthly', 'active', 0, NULL, 'Education'),
+('Subscription 09', 9.99, 'monthly', 'active', 1, NULL, 'Finance'),
+('Subscription 10', 8.99, 'monthly', 'active', 0, NULL, 'Finance'),
+('Subscription 11', 8.00, 'monthly', 'active', 0, NULL, 'Productivity'),
+('Subscription 12', 6.99, 'monthly', 'active', 1, NULL, 'AI Tools'),
+('Subscription 13', 5.33, 'monthly', 'active', 0, NULL, 'Business'),
+('Subscription 14', 3.99, 'monthly', 'active', 1, NULL, 'Finance'),
+('Subscription 15', 3.15, 'monthly', 'active', 1, NULL, 'Productivity'),
+('Subscription 16', 1.60, 'monthly', 'active', 1, NULL, 'Finance'),
+('Subscription 17', 21.28, 'monthly', 'active', 0, NULL, 'AI Tools'),
+('Subscription 18', 9.73, 'monthly', 'active', 0, NULL, 'Entertainment'),
+('Subscription 19', 9.74, 'monthly', 'active', 0, NULL, 'Creator Support'),
+('Subscription 20', 7.57, 'monthly', 'active', 0, NULL, 'Shopping'),
+('Subscription 21', 7.00, 'monthly', 'active', 0, '2026-10-10', 'Productivity'),
+('Subscription 22', 10.83, 'monthly', 'active', 0, NULL, 'Cloud & Storage'),
+('Subscription 23', NULL, 'monthly', 'failing', 0, NULL, 'Finance'),
+('Subscription 24', NULL, 'monthly', 'active', 0, '2026-09-15', 'Finance'),
+('Subscription 25', NULL, 'monthly', 'active', 0, NULL, 'Finance'),
+('Subscription 26', 14.06, 'monthly', 'active', 0, NULL, 'Entertainment'),
+('Subscription 27', 16.18, 'monthly', 'active', 0, NULL, 'Entertainment'),
+('Subscription 28', 39.99, 'monthly', 'active', 1, NULL, 'Other'),
+('Subscription 29', 12.00, 'monthly', 'active', 1, NULL, 'Education'),
+('Subscription 30', 25.00, 'monthly', 'active', 1, NULL, 'Other'),
+('Subscription 31', 15.95, 'monthly', 'active', 1, NULL, 'Business'),
+('Subscription 32', 2.14, 'monthly', 'active', 1, NULL, 'Business');
